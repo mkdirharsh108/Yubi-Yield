@@ -1,0 +1,7 @@
+[
+  {"maturity_date": "2025-04-15", "rate": "0.0410", "quote_type": "deposit", "day_count": "ACT/360"},
+  {"maturity_date": "2025-07-15", "rate": "0.0425", "quote_type": "deposit", "day_count": "ACT/360"},
+  {"maturity_date": "2026-01-15", "rate": "0.0440", "quote_type": "par_bond", "frequency": 2, "day_count": "30/360 US"},
+  {"maturity_date": "2027-01-15", "rate": "0.0465", "quote_type": "par_bond", "frequency": 2, "day_count": "30/360 US"},
+  {"maturity_date": "2030-01-15", "rate": "0.0495", "quote_type": "par_bond", "frequency": 2, "day_count": "30/360 US"}
+]
