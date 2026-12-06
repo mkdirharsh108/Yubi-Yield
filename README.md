@@ -318,8 +318,12 @@ The assignment only needs the GitHub repo and `make run`. Optionally, host the l
 1. Push the repo to GitHub.
 2. In Render, choose **New → Web Service** and connect the repo.
 3. Set **Runtime: Docker**. Render builds from the `Dockerfile`.
-4. The container must listen on `$PORT` (the app reads it and defaults to `8000`).
+4. The Dockerfile starts Uvicorn on `$PORT`, defaulting to `8000`.
 5. Set the health check path to `/health` and deploy.
+
+To verify locally, run `docker build -t yubi-yield .`, then
+`docker run --rm -e PORT=10000 -p 10000:10000 yubi-yield`. Open
+`http://localhost:10000/` for the UI or `http://localhost:10000/health` for the health check.
 
 Free instances may sleep when idle, so the first request can be slow.
 

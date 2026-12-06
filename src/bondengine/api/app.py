@@ -51,7 +51,7 @@ def create_app() -> FastAPI:
 
     @app.get("/health")
     async def health() -> dict[str, str]:
-        return {"status": "ok", "version": __version__}
+        return {"status": "ok"}
 
     @app.get("/", response_class=HTMLResponse)
     async def ui_index() -> HTMLResponse:

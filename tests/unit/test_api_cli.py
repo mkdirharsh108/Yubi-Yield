@@ -19,7 +19,9 @@ runner = CliRunner()
 
 def test_api_health_ui_price_batch_curve_elasticity() -> None:
     with TestClient(app) as client:
-        assert client.get("/health").status_code == 200
+        health_resp = client.get("/health")
+        assert health_resp.status_code == 200
+        assert health_resp.json() == {"status": "ok"}
         ui_resp = client.get("/")
         assert ui_resp.status_code == 200
         assert "Yubi Bond Pricing" in ui_resp.text
